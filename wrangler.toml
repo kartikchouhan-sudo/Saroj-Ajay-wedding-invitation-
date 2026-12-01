@@ -1,2 +1,7 @@
 name = "saroj-ajay-wedding-invitation"
 pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "saroj-ajay-wedding"
+database_id = "9fc90300-0c7a-42f0-a373-8d3e2d1fd67f"
