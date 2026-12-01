@@ -32,3 +32,8 @@ footer p{order:0;width:auto;margin:0}
  footer .footer-contact a{font-size:16px}
  footer p{order:0;width:100%;line-height:1.7}
 }
+
+/* Explicitly stack the two contact numbers vertically */
+footer .footer-contact{display:grid!important;grid-template-columns:1fr!important;grid-auto-flow:row!important;justify-items:center!important;align-items:center!important;gap:12px!important}
+footer .footer-contact span,footer .footer-contact a{display:block!important;width:100%!important;text-align:center!important}
+footer .footer-contact a+a{border-top:1px solid #c99a5b33;padding-top:12px!important}
