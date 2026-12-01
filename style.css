@@ -16,3 +16,19 @@
 @media(max-width:760px){.welcome-section{padding:78px 20px}.welcome-frame{padding:40px 17px}.welcome-message{font-size:13px}.welcome-hosts{grid-template-columns:1fr;gap:9px}.host-name{min-height:80px}.host-name strong{font-size:22px}.welcome-bottom{font-size:6px;letter-spacing:1.5px}}
 .hero h1.hero-names{white-space:nowrap;display:flex;width:100%;align-items:center;justify-content:center;gap:.12em;font-size:clamp(50px,11vw,130px);letter-spacing:-.055em;line-height:1;margin:12px auto 0}.hero h1.hero-names em{font-style:italic;align-self:center}.hero-saroj{display:inline-flex;flex-direction:column;align-items:center;line-height:.9}.hero-saroj .nickname{display:block;margin:10px 0 0;font:clamp(25px,3.4vw,37px)/1 var(--script);letter-spacing:0;color:var(--gold2)}.hero-ajay{display:inline-block}.welcome-bottom{border:0!important;background:transparent!important;box-shadow:none!important;outline:0!important;padding:14px 10px 10px!important;max-width:460px}.welcome-bottom strong{font-size:clamp(32px,5.4vw,43px);text-shadow:0 0 8px #d5a65d88,0 0 24px #d5a65d66,0 2px 1px #000!important}.welcome-bottom-caption{color:#e5c995;text-shadow:0 0 10px #d5a65d55}.welcome-bottom-ornament{font-size:19px;text-shadow:0 0 13px #d5a65d99}@media(max-width:760px){.hero h1.hero-names{font-size:clamp(46px,12.2vw,84px);letter-spacing:-.06em;gap:.1em}.hero-saroj .nickname{font-size:clamp(18px,5.2vw,25px);margin-top:9px}.welcome-bottom{margin-top:25px;padding:12px 8px 8px!important}.welcome-bottom strong{font-size:34px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Wedding footer contact layout */
+footer{flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 28px;padding:34px 6vw;text-align:center}
+footer .footer-mark{flex:0 0 100%;text-align:center}
+footer .footer-contact{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-width:190px;padding:14px 24px;border-top:1px solid #c99a5b55;border-bottom:1px solid #c99a5b55}
+footer .footer-contact span{font-size:7px;letter-spacing:2.5px;color:#d5a65d}
+footer .footer-contact a{font:500 15px var(--sans);letter-spacing:1.5px;color:#f0d39a;text-decoration:none;padding:3px 10px}
+footer .footer-contact a:hover{color:#fff}
+footer p{order:0;width:auto;margin:0}
+@media(max-width:760px){
+ footer{flex-direction:column;gap:15px;padding:30px 20px}
+ footer .footer-mark{flex:auto}
+ footer .footer-contact{width:min(100%,260px);gap:10px;padding:14px 20px}
+ footer .footer-contact a{font-size:16px}
+ footer p{order:0;width:100%;line-height:1.7}
+}
