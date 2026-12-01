@@ -1,0 +1,7 @@
+name = "saroj-ajay-wedding-invitation"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "saroj-ajay-wedding"
+database_id = "REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID"
